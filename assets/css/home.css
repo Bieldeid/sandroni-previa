@@ -296,6 +296,20 @@
   .h-demo-buttons { grid-template-columns: repeat(3, 1fr); }
   .h-demo-buttons .h-demo-reset { grid-column: 1 / -1; }
   .h-actions .btn { width: 100%; }
+  /* Empilhadas, as barras douradas viram uma régua horizontal que cresce 1/3, 2/3, 3/3 */
+  .h-bar { padding-bottom: 44px; }
+  .h-bar::after {
+    top: auto; bottom: 20px; right: auto; height: 8px; border-radius: 8px;
+    width: calc((100% - 36px) * var(--h) / 3);
+    transform: scaleX(0); transform-origin: left center;
+  }
+  .h-bar.is-visible::after, .no-js .h-bar::after { transform: scaleX(1); }
+}
+@media (max-width: 600px) {
+  /* Trilha fininha colada na borda, para o conteúdo ficar centralizado no celular */
+  :root { --trail-x: 8px; }
+  .trail .container { padding-left: 26px; padding-right: 18px; }
+  .trail-node { width: 13px; height: 13px; margin-left: -6.5px; border-width: 2px; }
 }
 @media (max-width: 480px) {
   .h-hero { padding-bottom: 64px; }
@@ -316,6 +330,6 @@
   .h-evo-bar { transform: none; }
   .h-evo-head { opacity: 1; }
   .h-evo-card { translate: none; }
-  .h-bar::after { transform: scaleY(1); transition: none; }
+  .h-bar::after { transform: none; transition: none; }
   .js .trail .reveal { translate: none; }
 }
