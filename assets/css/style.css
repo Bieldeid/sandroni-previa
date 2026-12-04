@@ -772,7 +772,9 @@ textarea.form-control { resize: vertical; min-height: 120px; }
   .section { padding: 64px 0; }
   .section-head { margin-bottom: 36px; }
   .page-hero { padding-top: calc(var(--header-h) + 36px); padding-bottom: 16px; }
-  .grid-3, .grid-2, .grid-4, .values-grid { grid-template-columns: 1fr; }
+  .grid-2 { grid-template-columns: 1fr; }
+  /* Tablet: cards em duas colunas para não virarem faixas largas demais */
+  .grid-3, .grid-4, .values-grid { grid-template-columns: repeat(2, 1fr); }
   .hero { padding-bottom: 56px; }
   .hero-floatcard { left: 12px; right: 12px; bottom: 12px; padding: 12px 14px; }
   .hero-media::after { display: none; }
@@ -797,6 +799,7 @@ textarea.form-control { resize: vertical; min-height: 120px; }
   .nav-links .nav-wa { display: block; margin-top: 10px; }
   .nav-links .nav-wa .btn { display: flex; width: 100%; padding: 15px 20px; color: #07350f; border-radius: var(--radius-pill); }
   .container { padding: 0 18px; }
+  .grid-3, .grid-4, .values-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 480px) {
