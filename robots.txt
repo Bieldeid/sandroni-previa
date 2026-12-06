@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sandronicontabilidade.netlify.app/sitemap.xml
+Sitemap: https://sandronicontabilidade.com.br/sitemap.xml
